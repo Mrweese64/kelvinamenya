@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#008080"/>
+      <stop offset="50%" style="stop-color:#006666"/>
+      <stop offset="100%" style="stop-color:#004D4D"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.08"/>
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="textglow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.45"/>
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0.25"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.04">
+    <line x1="0" y1="0" x2="1920" y2="1080" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="200" y1="0" x2="1920" y2="880" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="400" y1="0" x2="1920" y2="680" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="600" y1="0" x2="1920" y2="480" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="800" y1="0" x2="1920" y2="280" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="1000" y1="0" x2="1920" y2="80" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="0" y1="200" x2="1720" y2="1080" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="0" y1="400" x2="1520" y2="1080" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="0" y1="600" x2="1320" y2="1080" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="0" y1="800" x2="1120" y2="1080" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="1920" y1="0" x2="0" y2="1080" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="1720" y1="0" x2="0" y2="880" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="1520" y1="0" x2="0" y2="680" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="1320" y1="0" x2="0" y2="480" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="1120" y1="0" x2="0" y2="280" stroke="#FFFFFF" stroke-width="0.5"/>
+  </g>
+
+  <!-- Decorative geometric shapes -->
+  <circle cx="1500" cy="300" r="180" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.06"/>
+  <circle cx="1500" cy="300" r="140" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.05"/>
+  <circle cx="1500" cy="300" r="100" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.04"/>
+  
+  <rect x="300" y="650" width="200" height="200" rx="0" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.04" transform="rotate(45, 400, 750)"/>
+  <rect x="330" y="680" width="140" height="140" rx="0" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.03" transform="rotate(45, 400, 750)"/>
+
+  <!-- Shine overlay top -->
+  <rect width="1920" height="540" fill="url(#shine)"/>
+
+  <!-- Decorative line above branding -->
+  <line x1="760" y1="448" x2="1160" y2="448" stroke="#FFFFFF" stroke-width="0.8" opacity="0.2"/>
+
+  <!-- Main branding - BOLD and visible -->
+  <text x="960" y="500" text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', Tahoma, sans-serif" font-size="48" font-weight="bold" fill="#FFFFFF" opacity="0.35" letter-spacing="16">kelvinamenya.com</text>
+  
+  <!-- Subtitle -->
+  <text x="960" y="548" text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', Tahoma, sans-serif" font-size="16" fill="#FFFFFF" opacity="0.22" letter-spacing="10">SOFTWARE ENGINEER</text>
+
+  <!-- Decorative line below branding -->
+  <line x1="760" y1="570" x2="1160" y2="570" stroke="#FFFFFF" stroke-width="0.8" opacity="0.2"/>
+
+  <!-- Corner accent marks -->
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.1">
+    <line x1="60" y1="60" x2="120" y2="60"/>
+    <line x1="60" y1="60" x2="60" y2="120"/>
+    <line x1="1860" y1="60" x2="1800" y2="60"/>
+    <line x1="1860" y1="60" x2="1860" y2="120"/>
+    <line x1="60" y1="1020" x2="120" y2="1020"/>
+    <line x1="60" y1="1020" x2="60" y2="960"/>
+    <line x1="1860" y1="1020" x2="1800" y2="1020"/>
+    <line x1="1860" y1="1020" x2="1860" y2="960"/>
+  </g>
+</svg>
